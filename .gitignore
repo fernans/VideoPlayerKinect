@@ -1,0 +1,24 @@
+# Windows / macOS / editor artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+*.swp
+*~
+
+# IDE local settings
+.vs/
+.idea/
+*.user
+*.suo
+
+# Packaged Adobe AIR build output (self-build, not source)
+dev/VideoPlayerKinect.app/
+
+# Backup archive of the packaged build
+dev/VideoPlayerKinect.app.rar
+
+# Reference copies / backups
+Copia de */
+Backup_old/
